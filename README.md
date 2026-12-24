@@ -30,6 +30,16 @@ demo o como base para conectar una API real, no como formulario de producción.
 
 > Las consultas de la tabla son datos ficticios que la propia app siembra la primera vez que se abre.
 
+### 📱 Más capturas
+
+Nombres, correos y mensajes ficticios. Pulsa una imagen para verla en grande.
+
+| | |
+|:---:|:---:|
+| <a href="docs/screenshots/validacion.png"><img src="docs/screenshots/validacion.png" alt="Paso 1 con errores de nombre obligatorio y correo inválido" width="420" /></a><br /><sub>Paso 1: errores junto a cada campo</sub> | <a href="docs/screenshots/motivo.png"><img src="docs/screenshots/motivo.png" alt="Paso 2 con las opciones Soporte Técnico, Ventas y Sugerencias" width="420" /></a><br /><sub>Paso 2: motivo del contacto</sub> |
+| <a href="docs/screenshots/confirmacion.png"><img src="docs/screenshots/confirmacion.png" alt="Paso 3 con mensaje, resumen y términos aceptados" width="420" /></a><br /><sub>Paso 3: mensaje, resumen y aceptación de términos</sub> | <a href="docs/screenshots/envio-correcto.png"><img src="docs/screenshots/envio-correcto.png" alt="Formulario vacío y aviso de consulta enviada con éxito" width="420" /></a><br /><sub>Aviso de envío; el formulario vuelve al paso 1</sub> |
+| <a href="docs/screenshots/dashboard-tema-claro.png"><img src="docs/screenshots/dashboard-tema-claro.png" alt="Dashboard en tema claro con cuatro consultas pendientes" width="420" /></a><br /><sub>Dashboard en tema claro con las dos consultas recién enviadas</sub> | <a href="docs/screenshots/movil.png"><img src="docs/screenshots/movil.png" alt="Formulario en pantalla de móvil" width="200" /></a><br /><sub>Formulario en el móvil</sub> |
+
 ## ✨ Características
 
 | Característica | Detalle |
@@ -117,6 +127,7 @@ archivos: validación, wizard del formulario y modal. El CI
 
 ## 🚧 Lo que todavía no existe
 
+- El botón «Cambiar Contraseña» y el texto sobre la sesión en Settings son decorativos: no hay cuentas.
 - Backend, base de datos y persistencia compartida entre dispositivos.
 - Autenticación o roles para el panel de administración.
 - Envío real de correos o notificaciones (el switch de Settings es solo visual).
